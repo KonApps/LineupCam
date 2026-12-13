@@ -1,6 +1,6 @@
 # LineupCam — GitHub Pages Website
 
-Static site for **LineupCam: Before & After** by **KonApps** (`com.konapps.lineupcam`).
+Static site for **LineupCam: Before & After** by **KonApps** 
 
 ## Live URLs
 Once GitHub Pages is enabled (**Settings → Pages → Deploy from a branch → `main` / `/ (root)`**):
