@@ -57,7 +57,7 @@
         <li><strong>Job &amp; Client Records:</strong> Client names, job addresses, completion status, timestamps, and notes stored in a local SQLite database.</li>
         <li><strong>Before &amp; After Photos:</strong> Captured images and thumbnails saved <strong>strictly locally</strong> inside your private app vault — never uploaded to KonApps or cloud servers.</li>
         <li><strong>Business Branding Profile:</strong> Your company name, phone number, email, website, and optional company logo used to brand exported PDF reports and videos.</li>
-        <li><strong>Generated Exports:</strong> PDF completion reports and MP4 wipe videos generated locally on-device. They leave your device only when you explicitly share or save them using Android's native Share Sheet or Gallery save action.</li>
+        <li><strong>Generated Exports:</strong> PDF completion reports, Split JPG collages, and MP4 wipe videos generated locally on-device. They leave your device only when you explicitly share or save them using Android's native Share Sheet or Gallery save action.</li>
       </ul>
 
       <h2>2a. Optional Google Sign-In &amp; Cloud Profile / Job Log Sync</h2>
@@ -65,8 +65,8 @@
         You may optionally sign in with your Google account in Onboarding or Settings so your business setup and past job history survive device resets or phone upgrades. If you choose to sign in:
       </p>
       <ul>
-        <li><strong>What IS synced (Firebase Authentication &amp; Cloud Firestore):</strong> Your Google account email/UID, your business branding profile (company name, phone, email, website, and a compact copy of your company logo), and <strong>text-only job metadata</strong> (client name, address, optional GPS coordinates, notes, status, and timestamps).</li>
-        <li><strong>What is NEVER uploaded:</strong> Your Before/After job photos, thumbnails, exported PDFs, and 9:16 MP4 videos are <strong>never</strong> uploaded to Firebase or any cloud server.</li>
+        <li><strong>What IS synced (Firebase Authentication &amp; Cloud Firestore):</strong> Your Google account email/UID, your business branding profile (company name, phone, email, website, and a compact copy of your company logo), and <strong>text-only job metadata</strong> (client name, address, optional GPS coordinates, service tag, notes, status, and timestamps).</li>
+        <li><strong>What is NEVER uploaded:</strong> Your Before/After job photos, thumbnails, exported PDFs, Split JPGs, and 9:16 MP4 videos are <strong>never</strong> uploaded to Firebase or any cloud server.</li>
         <li><strong>Provider Policy:</strong> Cloud authentication and Firestore sync are hosted on Google Firebase. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.</li>
       </ul>
 
@@ -93,7 +93,7 @@
           <tr>
             <td><strong>Internet</strong> (<code>INTERNET</code>)</td>
             <td>Automatic</td>
-            <td>Used for optional address reverse-geocoding, optional Google Sign-In / Firebase profile &amp; job-log sync, and Google Play Billing / subscription verification via RevenueCat.</td>
+            <td>Used for optional address reverse-geocoding, optional Google Sign-In / Firebase profile &amp; job-log sync, crash diagnostics via Firebase Crashlytics, and Google Play Billing / subscription verification via RevenueCat.</td>
           </tr>
         </tbody>
       </table>
@@ -105,6 +105,7 @@
       <ul>
         <li><strong>Google Play Billing:</strong> Payment details (such as credit cards or Play balances) are handled solely by Google. KonApps never receives or stores your payment card details. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
         <li><strong>RevenueCat:</strong> We use the RevenueCat SDK solely to validate Google Play subscription entitlements and automatically restore your Pro status if you reinstall the app or switch Android devices. RevenueCat processes anonymous app user identifiers, purchase history/receipts, and basic technical diagnostics necessary for subscription fulfillment. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat's Privacy Policy</a>.</li>
+        <li><strong>Firebase Crashlytics (Stability &amp; Crash Diagnostics):</strong> In release builds, LineupCam uses Google Firebase Crashlytics to collect anonymous crash logs, stack traces, device model/Android OS version, and a Firebase Installation ID when the app crashes unexpectedly. This data is used solely to diagnose and fix camera, video encoding, and stability bugs—never for advertising or user tracking—and is automatically purged by Firebase after 90 days. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.</li>
       </ul>
       <p>
         LineupCam does <strong>not</strong> include advertising SDKs, behavioral ad trackers, or data brokers, and we never sell or rent user information.
