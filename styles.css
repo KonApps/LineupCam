@@ -76,14 +76,13 @@ a:hover {
   text-decoration: none;
 }
 
-.brand-mark {
+.brand-mark-img {
   width: 34px;
   height: 34px;
   border-radius: 9px;
-  background: var(--accent-amber);
-  display: grid;
-  place-items: center;
+  display: block;
   flex-shrink: 0;
+  border: 1px solid rgba(245, 158, 11, 0.45);
 }
 
 .brand-name {
