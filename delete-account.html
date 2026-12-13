@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delete Cloud Account &amp; Data — LineupCam by KonApps</title>
+  <meta name="description" content="How to permanently delete your optional LineupCam Google Sign-In account and synced cloud profile/job log data." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img class="brand-mark-img" src="./favicon.png" width="34" height="34" alt="LineupCam icon" />
+        <span class="brand-name">LineupCam</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./delete-account.html" class="active">Delete Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Account &amp; Data Deletion</span>
+      <h1>Delete Your Cloud Sync Account</h1>
+      <p class="legal-meta">
+        App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong>
+      </p>
+    </section>
+
+    <article class="legal-card">
+      <div class="summary-box">
+        <strong>Instant In-App Deletion (Fastest)</strong>
+        <p>
+          You can permanently delete your optional Google Sign-In account and all synced cloud data immediately inside the LineupCam app without contacting support.
+        </p>
+      </div>
+
+      <h2>Option 1: Delete Instantly Inside LineupCam</h2>
+      <ol style="padding-left: 20px; margin: 8px 0 18px; color: rgba(28, 28, 28, 0.84); font-size: 15px;">
+        <li style="margin-bottom: 6px;">Open <strong>LineupCam</strong> on your Android device.</li>
+        <li style="margin-bottom: 6px;">Tap the <strong>Settings</strong> (gear) icon in the top-right corner of the home screen.</li>
+        <li style="margin-bottom: 6px;">Under <strong>Cloud Profile &amp; Job Log Sync</strong>, tap <strong>Delete Cloud Account &amp; Data</strong>.</li>
+        <li style="margin-bottom: 6px;">Confirm deletion. All cloud records and your Firebase Authentication account are permanently erased immediately.</li>
+      </ol>
+
+      <h2>Option 2: Request Deletion via Email (If You Uninstalled the App)</h2>
+      <p>
+        If you no longer have LineupCam installed and want KonApps to delete your optional cloud sync account and synced Firestore records, email us from the Google account address you used to sign in:
+      </p>
+      <div class="cta-row" style="margin-top: 14px; margin-bottom: 20px;">
+        <a class="btn btn-dark" href="mailto:augokdemir@gmail.com?subject=LineupCam%20Cloud%20Account%20Deletion%20Request&body=Please%20permanently%20delete%20my%20LineupCam%20cloud%20account%20and%20all%20synced%20data%20associated%20with%20this%20email%20address.">Email Deletion Request (augokdemir@gmail.com)</a>
+      </div>
+      <p>
+        We verify and complete email deletion requests within <strong>7 days</strong> and confirm by reply email.
+      </p>
+
+      <h2>What Data Is Deleted vs. Kept Locally</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Stored in Cloud?</th>
+            <th>What Happens on Account Deletion</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Google Sign-In Account (Firebase Auth)</strong></td>
+            <td>Yes (only if you opted in)</td>
+            <td>Permanently deleted immediately (0 days retention after deletion).</td>
+          </tr>
+          <tr>
+            <td><strong>Business Profile &amp; Compressed Logo</strong> (Company Name, Phone, Email, Website)</td>
+            <td>Yes (Cloud Firestore)</td>
+            <td>Permanently deleted from Cloud Firestore immediately.</td>
+          </tr>
+          <tr>
+            <td><strong>Text-Only Job History Log</strong> (Client Name, Address, Notes, Dates, Status)</td>
+            <td>Yes (Cloud Firestore)</td>
+            <td>Permanently deleted from Cloud Firestore immediately.</td>
+          </tr>
+          <tr>
+            <td><strong>Before/After Job Photos, PDFs &amp; MP4 Videos</strong></td>
+            <td><strong>No — never uploaded</strong></td>
+            <td>Stored strictly on your device. Delete inside the app or uninstall LineupCam to erase them locally.</td>
+          </tr>
+          <tr>
+            <td><strong>Google Play Subscription Receipts</strong></td>
+            <td>Managed by Google Play / RevenueCat</td>
+            <td>Cancel active subscriptions in Google Play Store → Subscriptions. Email <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a> if you also want anonymous RevenueCat receipt logs purged.</td>
+          </tr>
+        </tbody>
+      </table>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 KonApps. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="./">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
