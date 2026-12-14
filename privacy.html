@@ -4,39 +4,48 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — LineupCam by KonApps</title>
-  <meta name="description" content="Privacy Policy for LineupCam: Before & After (com.konapps.lineupcam) by KonApps." />
+  <meta name="description" content="Privacy Policy for LineupCam: Before &amp; After (com.konapps.lineupcam) by KonApps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="stylesheet" href="./styles.css" />
+  <script src="./i18n.js" defer></script>
 </head>
-<body>
+<body data-page="privacy">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./">
         <img class="brand-mark-img" src="./favicon.png" width="34" height="34" alt="LineupCam icon" />
         <span class="brand-name">LineupCam</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="./">Overview</a>
-        <a href="./privacy.html" class="active">Privacy Policy</a>
-        <a href="./terms.html">Terms of Use</a>
-        <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Privacy%20Inquiry">Support</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./" data-shared="navOverview">Overview</a>
+          <a href="./privacy.html" class="active" data-shared="navPrivacy">Privacy Policy</a>
+          <a href="./terms.html" data-shared="navTerms">Terms of Use</a>
+          <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Privacy%20Inquiry" data-shared="navSupport">Support</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <span class="eyebrow green">Offline-First · Zero Cloud Photo Uploads</span>
-      <h1>Privacy Policy</h1>
-      <p class="legal-meta">
-        App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong> · Effective Date: December 13, 2026
+      <span class="eyebrow green" data-i18n="eyebrow">Offline-First · Zero Cloud Photo Uploads</span>
+      <h1 data-i18n="h1">Privacy Policy</h1>
+      <p class="legal-meta" data-i18n-html="meta">
+        App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong> · Effective Date: December 14, 2026
       </p>
     </section>
 
-    <article class="legal-card">
+    <article class="legal-card" id="legal-body">
       <div class="summary-box">
         <strong>Plain-English Summary</strong>
         <p>
@@ -55,7 +64,7 @@
       </p>
       <ul>
         <li><strong>Job &amp; Client Records:</strong> Client names, job addresses, completion status, timestamps, and notes stored in a local SQLite database.</li>
-        <li><strong>Before &amp; After Photos:</strong> Captured images and thumbnails saved <strong>strictly locally</strong> inside your private app vault — never uploaded to KonApps or cloud servers.</li>
+        <li><strong>Before &amp; After Photos:</strong> Captured images and thumbnails saved <strong>strictly locally</strong> inside your private on-device storage — never uploaded to KonApps or cloud servers.</li>
         <li><strong>Business Branding Profile:</strong> Your company name, phone number, email, website, and optional company logo used to brand exported PDF reports and videos.</li>
         <li><strong>Generated Exports:</strong> PDF completion reports, Split JPG collages, and MP4 wipe videos generated locally on-device. They leave your device only when you explicitly share or save them using Android's native Share Sheet or Gallery save action.</li>
       </ul>
@@ -113,7 +122,7 @@
 
       <h2>5. Backups (SAF ZIP Exports &amp; Android Auto Backup)</h2>
       <ul>
-        <li><strong>Full-Vault ZIP Backup (SAF):</strong> When you choose to export or restore a vault ZIP archive, Android's Storage Access Framework lets you save or pick the file directly from your chosen provider (such as Google Drive, OneDrive, or local storage). Those files transfer directly between your device and your chosen storage provider—never through KonApps servers.</li>
+        <li><strong>Backup ZIP Export (SAF):</strong> When you choose to export or restore a Backup ZIP archive, Android's Storage Access Framework lets you save or pick the file directly from your chosen provider (such as Google Drive, OneDrive, or local storage). Those files transfer directly between your device and your chosen storage provider—never through KonApps servers.</li>
         <li><strong>Android Auto Backup:</strong> Lightweight business branding settings (such as company name, contact info, and logo) may be backed up by the Android operating system to your personal Google account if you have Android Backup enabled in your device settings.</li>
       </ul>
 
@@ -122,8 +131,8 @@
         Because your jobs and photos are stored locally on your device, you remain in full control of retention and deletion at all times:
       </p>
       <ul>
-        <li><strong>Delete Individual Items:</strong> Delete any photo pair or entire job (along with its stored image files) directly inside LineupCam.</li>
-        <li><strong>Delete All Local App Data:</strong> Clearing app storage in Android Settings or uninstalling LineupCam permanently deletes the local database and private photo vault on your device.</li>
+        <li><strong>Delete Individual Items:</strong> Delete any Before/After shot or entire job (along with its stored image files) directly inside LineupCam.</li>
+        <li><strong>Delete All Local App Data:</strong> Clearing app storage in Android Settings or uninstalling LineupCam permanently deletes the local database and private photos on your device.</li>
         <li><strong>Delete Optional Cloud Sync Account &amp; Data:</strong> Open <strong>Settings → Cloud Profile &amp; Job Log Sync → Delete Cloud Account &amp; Data</strong> inside LineupCam for instant permanent deletion, or visit our <a href="./delete-account.html">Account Deletion page</a> / email <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Data%20Deletion%20Request">augokdemir@gmail.com</a>.</li>
         <li><strong>Subscription Records:</strong> Anonymous subscription receipt records retained by RevenueCat for entitlement verification can be requested for deletion by contacting <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Data%20Deletion%20Request">augokdemir@gmail.com</a>.</li>
       </ul>
@@ -147,10 +156,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 KonApps. All rights reserved.</span>
+      <span data-shared="footerRights">© 2026 KonApps. All rights reserved.</span>
       <div class="footer-links">
-        <a href="./">Overview</a>
-        <a href="./terms.html">Terms of Use</a>
+        <a href="./" data-shared="navOverview">Overview</a>
+        <a href="./terms.html" data-shared="navTerms">Terms of Use</a>
+        <a href="./delete-account.html" data-shared="navDelete">Delete Account</a>
         <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>
       </div>
     </div>

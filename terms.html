@@ -4,39 +4,48 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Terms of Use — LineupCam by KonApps</title>
-  <meta name="description" content="Terms of Use for LineupCam: Before & After (com.konapps.lineupcam) by KonApps." />
+  <meta name="description" content="Terms of Use for LineupCam: Before &amp; After (com.konapps.lineupcam) by KonApps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="stylesheet" href="./styles.css" />
+  <script src="./i18n.js" defer></script>
 </head>
-<body>
+<body data-page="terms">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./">
         <img class="brand-mark-img" src="./favicon.png" width="34" height="34" alt="LineupCam icon" />
         <span class="brand-name">LineupCam</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="./">Overview</a>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html" class="active">Terms of Use</a>
-        <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">Support</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./" data-shared="navOverview">Overview</a>
+          <a href="./privacy.html" data-shared="navPrivacy">Privacy Policy</a>
+          <a href="./terms.html" class="active" data-shared="navTerms">Terms of Use</a>
+          <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support" data-shared="navSupport">Support</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <span class="eyebrow">Legal</span>
-      <h1>Terms of Use</h1>
-      <p class="legal-meta">
-        App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong> · Effective Date: December 13, 2026
+      <span class="eyebrow" data-i18n="eyebrow">Legal</span>
+      <h1 data-i18n="h1">Terms of Use</h1>
+      <p class="legal-meta" data-i18n-html="meta">
+        App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong> · Effective Date: December 14, 2026
       </p>
     </section>
 
-    <article class="legal-card">
+    <article class="legal-card" id="legal-body">
       <h2>1. Acceptance of Terms</h2>
       <p>
         By downloading, installing, or using <strong>LineupCam: Before &amp; After</strong> ("the App"), you agree to these Terms of Use and our <a href="./privacy.html">Privacy Policy</a>. If you do not agree, do not use the App.
@@ -49,7 +58,7 @@
 
       <h2>3. Free Tier &amp; LineupCam Pro Subscriptions</h2>
       <ul>
-        <li><strong>Free Tier:</strong> Includes up to 3 jobs per calendar month with unlimited photo pairs per job. Exports generated on the Free Tier include a subtle <em>"Aligned with LineupCam"</em> watermark.</li>
+        <li><strong>Free Tier:</strong> Includes up to 3 jobs per calendar month with unlimited Before/After shots per job. Exports generated on the Free Tier include a subtle <em>"Aligned with LineupCam"</em> watermark.</li>
         <li><strong>LineupCam Pro:</strong> Available via auto-renewing Weekly, Monthly, or Annual subscriptions billed through your Google Play account. Where offered, the Annual plan may include a 14-day free trial for eligible new subscribers.</li>
         <li><strong>Auto-Renewal &amp; Cancellation:</strong> Subscriptions automatically renew at the end of each billing period (or free trial) unless canceled at least 24 hours before the renewal date. You can manage or cancel your subscription anytime in <strong>Google Play Store → Payments &amp; subscriptions → Subscriptions</strong>.</li>
         <li><strong>Refunds:</strong> All purchases and refund requests are governed by Google Play's billing and refund policies.</li>
@@ -57,7 +66,7 @@
 
       <h2>4. Your Content &amp; Local Backup Responsibility</h2>
       <p>
-        You retain 100% ownership of all photos, logos, notes, PDF reports, and videos you create in LineupCam. Because LineupCam is an offline-first application that stores your job vault locally on your device, <strong>you are responsible for backing up your data</strong> (for example, using the Full-Vault ZIP export feature) before resetting, replacing, or uninstalling the App. KonApps cannot recover lost local device data.
+        You retain 100% ownership of all photos, logos, notes, PDF reports, and videos you create in LineupCam. Because LineupCam is an offline-first application that stores your jobs locally on your device, <strong>you are responsible for backing up your data</strong> (for example, using the Backup ZIP export feature) before resetting, replacing, or uninstalling the App. KonApps cannot recover lost local device data.
       </p>
 
       <h2>5. Acceptable Use &amp; Legal Proof Disclaimer</h2>
@@ -84,10 +93,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 KonApps. All rights reserved.</span>
+      <span data-shared="footerRights">© 2026 KonApps. All rights reserved.</span>
       <div class="footer-links">
-        <a href="./">Overview</a>
-        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./" data-shared="navOverview">Overview</a>
+        <a href="./privacy.html" data-shared="navPrivacy">Privacy Policy</a>
+        <a href="./delete-account.html" data-shared="navDelete">Delete Account</a>
         <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>
       </div>
     </div>

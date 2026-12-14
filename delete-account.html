@@ -10,33 +10,42 @@
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="stylesheet" href="./styles.css" />
+  <script src="./i18n.js" defer></script>
 </head>
-<body>
+<body data-page="deleteAccount">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./">
         <img class="brand-mark-img" src="./favicon.png" width="34" height="34" alt="LineupCam icon" />
         <span class="brand-name">LineupCam</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="./">Overview</a>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html">Terms of Use</a>
-        <a href="./delete-account.html" class="active">Delete Account</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./" data-shared="navOverview">Overview</a>
+          <a href="./privacy.html" data-shared="navPrivacy">Privacy Policy</a>
+          <a href="./terms.html" data-shared="navTerms">Terms of Use</a>
+          <a href="./delete-account.html" class="active" data-shared="navDelete">Delete Account</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <span class="eyebrow">Account &amp; Data Deletion</span>
-      <h1>Delete Your Cloud Sync Account</h1>
-      <p class="legal-meta">
+      <span class="eyebrow" data-i18n="eyebrow">Account &amp; Data Deletion</span>
+      <h1 data-i18n="h1">Delete Your Cloud Sync Account</h1>
+      <p class="legal-meta" data-i18n-html="meta">
         App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong>
       </p>
     </section>
 
-    <article class="legal-card">
+    <article class="legal-card" id="legal-body">
       <div class="summary-box">
         <strong>Instant In-App Deletion (Fastest)</strong>
         <p>
@@ -45,11 +54,11 @@
       </div>
 
       <h2>Option 1: Delete Instantly Inside LineupCam</h2>
-      <ol style="padding-left: 20px; margin: 8px 0 18px; color: rgba(28, 28, 28, 0.84); font-size: 15px;">
-        <li style="margin-bottom: 6px;">Open <strong>LineupCam</strong> on your Android device.</li>
-        <li style="margin-bottom: 6px;">Tap the <strong>Settings</strong> (gear) icon in the top-right corner of the home screen.</li>
-        <li style="margin-bottom: 6px;">Under <strong>Cloud Profile &amp; Job Log Sync</strong>, tap <strong>Delete Cloud Account &amp; Data</strong>.</li>
-        <li style="margin-bottom: 6px;">Confirm deletion. All cloud records and your Firebase Authentication account are permanently erased immediately.</li>
+      <ol>
+        <li>Open <strong>LineupCam</strong> on your Android device.</li>
+        <li>Tap the <strong>Settings</strong> (gear) icon in the top-right corner of the home screen.</li>
+        <li>Under <strong>Cloud Profile &amp; Job Log Sync</strong>, tap <strong>Delete Cloud Account &amp; Data</strong>.</li>
+        <li>Confirm deletion. All cloud records and your Firebase Authentication account are permanently erased immediately.</li>
       </ol>
 
       <h2>Option 2: Request Deletion via Email (If You Uninstalled the App)</h2>
@@ -110,11 +119,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 KonApps. All rights reserved.</span>
+      <span data-shared="footerRights">© 2026 KonApps. All rights reserved.</span>
       <div class="footer-links">
-        <a href="./">Overview</a>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html">Terms of Use</a>
+        <a href="./" data-shared="navOverview">Overview</a>
+        <a href="./privacy.html" data-shared="navPrivacy">Privacy Policy</a>
+        <a href="./terms.html" data-shared="navTerms">Terms of Use</a>
         <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>
       </div>
     </div>

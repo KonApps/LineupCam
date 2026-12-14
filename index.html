@@ -4,74 +4,93 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>LineupCam — Offline Before &amp; After Camera for Solo Tradespeople</title>
-  <meta name="description" content="Line up pixel-accurate before-and-after job photos offline, generate GPS-verified PDF completion reports, and export 9:16 wipe videos on Android." />
+  <meta name="description" content="Line up pixel-accurate before-and-after job shots offline, generate GPS-verified PDF completion reports, and export 9:16 wipe videos &amp; split JPGs on Android." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="stylesheet" href="./styles.css" />
+  <script src="./i18n.js" defer></script>
 </head>
-<body>
+<body data-page="home">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./">
         <img class="brand-mark-img" src="./favicon.png" width="34" height="34" alt="LineupCam icon" />
         <span class="brand-name">LineupCam</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="./" class="active">Overview</a>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html">Terms of Use</a>
-        <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">Support</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./" class="active" data-shared="navOverview">Overview</a>
+          <a href="./privacy.html" data-shared="navPrivacy">Privacy Policy</a>
+          <a href="./terms.html" data-shared="navTerms">Terms of Use</a>
+          <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support" data-shared="navSupport">Support</a>
+        </nav>
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <span class="eyebrow">Android · 100% Offline-First</span>
-      <h1>Perfect Before &amp; After job shots, zero gallery clutter.</h1>
-      <p class="lead">
-        LineupCam is built by KonApps for solo pressure washers, mobile detailers, cleaners, handymen, painters, and landscapers. Align shots with a live ghost overlay, create GPS-stamped PDF proof reports, and export 9:16 wipe videos locally on your phone.
+      <span class="eyebrow" data-i18n="eyebrow">Android · 100% Offline-First · 3 Free Jobs / Month</span>
+      <h1 data-i18n="h1">Perfect Before &amp; After job shots, zero gallery clutter.</h1>
+      <p class="lead" data-i18n="lead">
+        LineupCam is built by KonApps for solo pressure washers, mobile detailers, cleaners, handymen, painters, and landscapers. Align shots with a live ghost overlay, create GPS-stamped PDF proof reports, and export 9:16 wipe videos &amp; split JPGs locally on your phone.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">Contact Support</a>
-        <a class="btn btn-outline" href="./privacy.html">Read Privacy Policy</a>
+        <a class="btn btn-primary" href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support" data-i18n="ctaPrimary">Contact Support</a>
+        <a class="btn btn-outline" href="./privacy.html" data-i18n="ctaSecondary">Read Privacy Policy</a>
       </div>
     </section>
 
     <section class="section">
       <div class="grid-2">
         <article class="card">
-          <h3>Ghost Overlay Camera</h3>
-          <p>Tap any Before photo to line up your After shot with a semi-transparent overlay, opacity slider, gridlines, and automatic zoom recall.</p>
+          <h3 data-i18n="f1Title">Ghost Overlay Camera</h3>
+          <p data-i18n="f1Body">Tap any Before shot to line up your After photo with a live semi-transparent overlay, graduated opacity dial, gridlines, and automatic zoom recall.</p>
         </article>
         <article class="card">
-          <h3>Isolated .nomedia Job Vault</h3>
-          <p>All job photos live inside app-private storage organized by client job—never mixing dirty jobsite shots into your personal gallery.</p>
+          <h3 data-i18n="f2Title">Private On-Device Storage</h3>
+          <p data-i18n="f2Body">All job photos stay isolated inside LineupCam organized by client job—never mixing jobsite shots into your personal photo gallery.</p>
         </article>
         <article class="card">
-          <h3>Verified PDF Proof Reports</h3>
-          <p>Export branded Before/After completion PDFs with capture timestamps, optional GPS coordinates, and completion notes—even in Airplane Mode.</p>
+          <h3 data-i18n="f3Title">Verified Proof PDFs &amp; Split JPGs</h3>
+          <p data-i18n="f3Body">Export branded Before/After completion PDFs with capture timestamps, optional GPS coordinates, and crisp 1:1 or 4:5 Split JPGs—even in Airplane Mode.</p>
         </article>
         <article class="card">
-          <h3>On-Device 9:16 Wipe Videos</h3>
-          <p>Render smooth 30fps vertical or square Before/After wipe MP4s locally using Android hardware encoding, ready for Reels, TikTok, or client texts.</p>
+          <h3 data-i18n="f4Title">On-Device 9:16 Wipe Reels</h3>
+          <p data-i18n="f4Body">Render smooth 30fps vertical or square Before/After wipe MP4s locally using Android hardware encoding, ready for Reels, Shorts, TikTok, or client texts.</p>
         </article>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" style="padding-top: 0;">
+      <div class="card card-amber">
+        <h2 data-i18n="freeTitle">Start free — 3 full jobs every month</h2>
+        <p data-i18n="freeBody">
+          Try LineupCam free with 3 complete jobs per month and unlimited Before/After shots per job. Upgrade to LineupCam Pro anytime for unlimited jobs, custom company logo branding, watermark removal, and 1-tap Backup ZIP exports.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
       <div class="card">
-        <h2>Need help or have feedback?</h2>
-        <p style="margin-bottom: 14px;">
+        <h2 data-i18n="helpTitle">Need help or have feedback?</h2>
+        <p style="margin-bottom: 14px;" data-i18n="helpBody">
           If you have a question about LineupCam, billing, backups, or data deletion, email KonApps directly and we will respond as quickly as possible.
         </p>
-        <p>
+        <p data-i18n-html="helpMeta">
           <strong>Support Email:</strong>
           <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br />
           <strong>Developer:</strong> KonApps<br />
-          <strong>Android Package:</strong> <code>com.konapps.lineupcam</code>
+          <strong>Android Package:</strong> <code>com.konapps.lineupcam</code><br />
+          <strong>Languages:</strong> English, Türkçe, Español, Deutsch
         </p>
       </div>
     </section>
@@ -79,11 +98,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 KonApps. All rights reserved.</span>
+      <span data-shared="footerRights">© 2026 KonApps. All rights reserved.</span>
       <div class="footer-links">
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html">Terms of Use</a>
-        <a href="./delete-account.html">Delete Account</a>
+        <a href="./privacy.html" data-shared="navPrivacy">Privacy Policy</a>
+        <a href="./terms.html" data-shared="navTerms">Terms of Use</a>
+        <a href="./delete-account.html" data-shared="navDelete">Delete Account</a>
         <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a>
       </div>
     </div>
