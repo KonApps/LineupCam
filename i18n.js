@@ -59,7 +59,7 @@
         helpTitle: "Need help or have feedback?",
         helpBody: "If you have a question about LineupCam, billing, backups, or data deletion, email KonApps directly and we will respond as quickly as possible.",
         helpMeta:
-          '<strong>Support Email:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Developer:</strong> KonApps<br /><strong>Android Package:</strong> <code>com.konapps.lineupcam</code><br /><strong>Languages:</strong> English, Türkçe, Español, Deutsch',
+          '<strong>Support Email:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Developer:</strong> KonApps<br /><strong>Languages:</strong> English, Türkçe, Español, Deutsch',
       },
       tr: {
         title: "LineupCam — Bireysel Ustalar İçin Çevrimdışı Önce & Sonra Kamerası",
@@ -81,7 +81,7 @@
         helpTitle: "Yardıma mı ihtiyacınız var veya geri bildiriminiz mi var?",
         helpBody: "LineupCam, abonelikler, yedekleme veya veri silme hakkında sorunuz varsa doğrudan KonApps'e e-posta gönderin; en kısa sürede dönüş yapalım.",
         helpMeta:
-          '<strong>Destek E-postası:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Geliştirici:</strong> KonApps<br /><strong>Android Paketi:</strong> <code>com.konapps.lineupcam</code><br /><strong>Diller:</strong> English, Türkçe, Español, Deutsch',
+          '<strong>Destek E-postası:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Geliştirici:</strong> KonApps<br /><strong>Diller:</strong> English, Türkçe, Español, Deutsch',
       },
       es: {
         title: "LineupCam — Cámara Antes y Después Sin Conexión para Profesionales",
@@ -103,7 +103,7 @@
         helpTitle: "¿Necesitas ayuda o tienes sugerencias?",
         helpBody: "Si tienes dudas sobre LineupCam, pagos, respaldos o eliminación de datos, escribe directamente a KonApps y te responderemos lo antes posible.",
         helpMeta:
-          '<strong>Correo de Soporte:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Desarrollador:</strong> KonApps<br /><strong>Paquete Android:</strong> <code>com.konapps.lineupcam</code><br /><strong>Idiomas:</strong> English, Türkçe, Español, Deutsch',
+          '<strong>Correo de Soporte:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Desarrollador:</strong> KonApps<br /><strong>Idiomas:</strong> English, Türkçe, Español, Deutsch',
       },
       de: {
         title: "LineupCam — Offline Vorher-Nachher-Kamera für Solo-Handwerker",
@@ -125,7 +125,7 @@
         helpTitle: "Hilfe oder Feedback?",
         helpBody: "Bei Fragen zu LineupCam, Abos, Backups oder Datenlöschung schreib KonApps direkt per E-Mail — wir melden uns schnellstmöglich.",
         helpMeta:
-          '<strong>Support-E-Mail:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Entwickler:</strong> KonApps<br /><strong>Android-Paket:</strong> <code>com.konapps.lineupcam</code><br /><strong>Sprachen:</strong> English, Türkçe, Español, Deutsch',
+          '<strong>Support-E-Mail:</strong> <a href="mailto:augokdemir@gmail.com?subject=LineupCam%20Support">augokdemir@gmail.com</a><br /><strong>Entwickler:</strong> KonApps<br /><strong>Sprachen:</strong> English, Türkçe, Español, Deutsch',
       },
     },
 
@@ -134,21 +134,21 @@
         title: "Privacy Policy — LineupCam by KonApps",
         eyebrow: "Offline-First · Zero Cloud Photo Uploads",
         h1: "Privacy Policy",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong> · Effective Date: December 14, 2026',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Developer: <strong>KonApps</strong> · Effective Date: December 14, 2026',
         body: null, // Uses semantic English HTML in privacy.html
       },
       tr: {
         title: "Gizlilik Politikası — LineupCam (KonApps)",
         eyebrow: "Önce Çevrimdışı · Buluta Fotoğraf Yüklenmez",
         h1: "Gizlilik Politikası",
-        meta: 'Uygulama: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Geliştirici: <strong>KonApps</strong> · Yürürlük Tarihi: 14 Aralık 2026',
+        meta: 'Uygulama: <strong>LineupCam: Before &amp; After</strong> · Geliştirici: <strong>KonApps</strong> · Yürürlük Tarihi: 14 Aralık 2026',
         body: `
           <div class="summary-box">
             <strong>Kısa Özet</strong>
             <p>LineupCam %100 çevrimdışı çalışacak şekilde tasarlanmıştır. İş fotoğraflarınız, müşteri adlarınız, notlarınız, PDF raporlarınız, 9:16 videolarınız ve şirket logonuz Android cihazınızda yerel olarak saklanır. KonApps kullanıcı fotoğraf sunucusu işletmez, verilerinizi satmaz ve üçüncü taraf reklam göstermez.</p>
           </div>
           <h2>1. Biz Kimiz</h2>
-          <p>Bu Gizlilik Politikası, <strong>KonApps</strong>'in <strong>LineupCam: Before &amp; After</strong> Android uygulaması (<code>com.konapps.lineupcam</code>) kapsamında bilgileri nasıl işlediğini açıklar. Sorularınız için <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a> adresinden bize ulaşabilirsiniz.</p>
+          <p>Bu Gizlilik Politikası, <strong>KonApps</strong>'in <strong>LineupCam: Before &amp; After</strong> Android uygulaması kapsamında bilgileri nasıl işlediğini açıklar. Sorularınız için <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a> adresinden bize ulaşabilirsiniz.</p>
           <h2>2. Cihazınızda Yerel Olarak Saklanan Veriler</h2>
           <p>LineupCam giriş gerektirmeden %100 çevrimdışı çalışır. Tüm iş fotoğrafları ve dışa aktarımlar Android uygulamasına özel depolama alanında (kişisel galerinize karışmaması için <code>.nomedia</code> korumasıyla) tutulur:</p>
           <ul>
@@ -194,14 +194,14 @@
         title: "Política de Privacidad — LineupCam por KonApps",
         eyebrow: "100% Sin Conexión · Cero Fotos en la Nube",
         h1: "Política de Privacidad",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Desarrollador: <strong>KonApps</strong> · Fecha de vigencia: 14 de diciembre de 2026',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Desarrollador: <strong>KonApps</strong> · Fecha de vigencia: 14 de diciembre de 2026',
         body: `
           <div class="summary-box">
             <strong>Resumen Claro</strong>
             <p>LineupCam funciona 100% sin conexión. Tus fotos de trabajo, clientes, notas, PDFs, videos 9:16 y logo de empresa permanecen localmente en tu dispositivo Android. KonApps no opera servidores de fotos de usuarios, no vende tus datos y no muestra anuncios de terceros.</p>
           </div>
           <h2>1. Quiénes Somos</h2>
-          <p>Esta Política de Privacidad explica cómo <strong>KonApps</strong> gestiona la información en la aplicación Android <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>). Para consultas, escríbenos a <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>.</p>
+          <p>Esta Política de Privacidad explica cómo <strong>KonApps</strong> gestiona la información en la aplicación Android <strong>LineupCam: Before &amp; After</strong>. Para consultas, escríbenos a <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>.</p>
           <h2>2. Datos Almacenados Localmente en Tu Dispositivo</h2>
           <p>LineupCam funciona sin inicio de sesión obligatorio. Todas las fotos y exportaciones permanecen dentro del almacenamiento privado de la app (protegido con <code>.nomedia</code> para no mezclarse con tu galería personal):</p>
           <ul>
@@ -241,14 +241,14 @@
         title: "Datenschutzerklärung — LineupCam von KonApps",
         eyebrow: "Offline-First · Keine Foto-Uploads in die Cloud",
         h1: "Datenschutzerklärung",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Entwickler: <strong>KonApps</strong> · Stand: 14. Dezember 2026',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Entwickler: <strong>KonApps</strong> · Stand: 14. Dezember 2026',
         body: `
           <div class="summary-box">
             <strong>Kurzfassung</strong>
             <p>LineupCam funktioniert zu 100% offline. Deine Arbeitsfotos, Kundennamen, Notizen, PDF-Berichte, 9:16-Videos und dein Firmenlogo bleiben lokal auf deinem Android-Gerät. KonApps betreibt keine Foto-Server, verkauft keine Daten und zeigt keine Werbung.</p>
           </div>
           <h2>1. Verantwortlicher</h2>
-          <p>Diese Datenschutzerklärung erläutert, wie <strong>KonApps</strong> Daten in der Android-App <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) verarbeitet. Kontakt: <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>.</p>
+          <p>Diese Datenschutzerklärung erläutert, wie <strong>KonApps</strong> Daten in der Android-App <strong>LineupCam: Before &amp; After</strong> verarbeitet. Kontakt: <a href="mailto:augokdemir@gmail.com">augokdemir@gmail.com</a>.</p>
           <h2>2. Lokal auf deinem Gerät gespeicherte Daten</h2>
           <p>LineupCam benötigt keinen Pflicht-Login. Alle Fotos bleiben im privaten App-Speicher (mit <code>.nomedia</code> geschützt, damit nichts in deiner privaten Galerie landet):</p>
           <ul>
@@ -291,14 +291,14 @@
         title: "Terms of Use — LineupCam by KonApps",
         eyebrow: "Legal",
         h1: "Terms of Use",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong> · Effective Date: December 14, 2026',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Developer: <strong>KonApps</strong> · Effective Date: December 14, 2026',
         body: null,
       },
       tr: {
         title: "Kullanım Koşulları — LineupCam (KonApps)",
         eyebrow: "Yasal",
         h1: "Kullanım Koşulları",
-        meta: 'Uygulama: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Geliştirici: <strong>KonApps</strong> · Yürürlük Tarihi: 14 Aralık 2026',
+        meta: 'Uygulama: <strong>LineupCam: Before &amp; After</strong> · Geliştirici: <strong>KonApps</strong> · Yürürlük Tarihi: 14 Aralık 2026',
         body: `
           <h2>1. Koşulların Kabulü</h2>
           <p><strong>LineupCam: Before &amp; After</strong> uygulamasını indirerek veya kullanarak bu Kullanım Koşullarını ve <a href="./privacy.html">Gizlilik Politikamızı</a> kabul etmiş olursunuz.</p>
@@ -325,7 +325,7 @@
         title: "Términos de Uso — LineupCam por KonApps",
         eyebrow: "Legal",
         h1: "Términos de Uso",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Desarrollador: <strong>KonApps</strong> · Fecha de vigencia: 14 de diciembre de 2026',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Desarrollador: <strong>KonApps</strong> · Fecha de vigencia: 14 de diciembre de 2026',
         body: `
           <h2>1. Aceptación de los Términos</h2>
           <p>Al descargar o usar <strong>LineupCam: Before &amp; After</strong>, aceptas estos Términos de Uso y nuestra <a href="./privacy.html">Política de Privacidad</a>.</p>
@@ -352,7 +352,7 @@
         title: "Nutzungsbedingungen — LineupCam von KonApps",
         eyebrow: "Rechtliches",
         h1: "Nutzungsbedingungen",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Entwickler: <strong>KonApps</strong> · Stand: 14. Dezember 2026',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Entwickler: <strong>KonApps</strong> · Stand: 14. Dezember 2026',
         body: `
           <h2>1. Geltung der Bedingungen</h2>
           <p>Mit dem Herunterladen oder Nutzen von <strong>LineupCam: Before &amp; After</strong> akzeptierst du diese Nutzungsbedingungen sowie unsere <a href="./privacy.html">Datenschutzerklärung</a>.</p>
@@ -382,14 +382,14 @@
         title: "Delete Cloud Account & Data — LineupCam by KonApps",
         eyebrow: "Account & Data Deletion",
         h1: "Delete Your Cloud Sync Account",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Developer: <strong>KonApps</strong>',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Developer: <strong>KonApps</strong>',
         body: null,
       },
       tr: {
         title: "Bulut Hesabını ve Verileri Sil — LineupCam (KonApps)",
         eyebrow: "Hesap ve Veri Silme",
         h1: "Bulut Eşitleme Hesabınızı Silin",
-        meta: 'Uygulama: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Geliştirici: <strong>KonApps</strong>',
+        meta: 'Uygulama: <strong>LineupCam: Before &amp; After</strong> · Geliştirici: <strong>KonApps</strong>',
         body: `
           <div class="summary-box">
             <strong>Uygulama İçinden Anında Silme (En Hızlı)</strong>
@@ -425,7 +425,7 @@
         title: "Eliminar Cuenta y Datos en Nube — LineupCam por KonApps",
         eyebrow: "Eliminación de Cuenta y Datos",
         h1: "Elimina Tu Cuenta de Sincronización en Nube",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Desarrollador: <strong>KonApps</strong>',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Desarrollador: <strong>KonApps</strong>',
         body: `
           <div class="summary-box">
             <strong>Eliminación Instantánea en la App (Más Rápido)</strong>
@@ -461,7 +461,7 @@
         title: "Cloud-Konto & Daten löschen — LineupCam von KonApps",
         eyebrow: "Konto- & Datenlöschung",
         h1: "Cloud-Sync-Konto dauerhaft löschen",
-        meta: 'App: <strong>LineupCam: Before &amp; After</strong> (<code>com.konapps.lineupcam</code>) · Entwickler: <strong>KonApps</strong>',
+        meta: 'App: <strong>LineupCam: Before &amp; After</strong> · Entwickler: <strong>KonApps</strong>',
         body: `
           <div class="summary-box">
             <strong>Sofortige Löschung in der App (Am schnellsten)</strong>
