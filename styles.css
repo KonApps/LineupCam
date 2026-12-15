@@ -1,22 +1,22 @@
 :root {
-  --bg-page: #f3f1ec;
+  --bg-page: #f4f2ec;
   --bg-surface: #ffffff;
-  --bg-subtle: #eae7e0;
-  --bg-stage: #e7e3da;
-  --border-passive: rgba(24, 24, 27, 0.09);
-  --border-interactive: rgba(24, 24, 27, 0.22);
+  --bg-subtle: #ece9e1;
+  --bg-stage: #e6e2d8;
+  --border-passive: #dfdcd3;
+  --border-interactive: rgba(17, 17, 19, 0.22);
   --text-primary: #111113;
-  --text-secondary: #575652;
-  --text-muted: #8a8780;
+  --text-secondary: #4f4d47;
+  --text-muted: #646159;
   --accent-amber: #e59008;
-  --accent-amber-soft: rgba(245, 158, 11, 0.14);
-  --accent-amber-border: rgba(217, 119, 6, 0.34);
+  --accent-amber-soft: #fdf3dc;
+  --accent-amber-border: rgba(229, 144, 8, 0.45);
   --accent-amber-ink: #92400e;
-  --badge-green-bg: rgba(22, 163, 74, 0.12);
+  --badge-green-bg: #e7f6ec;
   --badge-green-ink: #15803d;
-  --radius-card: 18px;
+  --radius-card: 16px;
   --radius-btn: 12px;
-  --shadow-card: 0 4px 16px rgba(20, 18, 14, 0.05);
+  --shadow-card: none;
 }
 
 *,
@@ -66,7 +66,7 @@ code {
 /* Header / Nav */
 .site-header {
   border-bottom: 1px solid var(--border-passive);
-  background: rgba(243, 241, 236, 0.92);
+  background: rgba(244, 242, 236, 0.94);
   backdrop-filter: blur(10px);
   position: sticky;
   top: 0;
@@ -165,7 +165,7 @@ code {
 .lang-btn.active {
   background: var(--bg-surface);
   color: var(--text-primary);
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-passive);
 }
 
 /* Hero & Page Header */
@@ -257,8 +257,29 @@ h1 {
 
 .grid-2 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.showcase-frame {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid var(--border-passive);
+  background: var(--bg-stage);
+  aspect-ratio: 9 / 16;
+}
+
+.showcase-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .card {
@@ -424,5 +445,14 @@ h1 {
   .header-right {
     width: 100%;
     justify-content: space-between;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase-grid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
   }
 }

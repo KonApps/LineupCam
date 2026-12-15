@@ -549,6 +549,11 @@
       legalEl.innerHTML = page.body === null ? defaultEnBodyHtml : page.body;
     }
 
+    document.querySelectorAll("[data-lang-img]").forEach((img) => {
+      const key = img.dataset.langImg;
+      if (key) img.src = `./assets/${lang}_${key}.jpg`;
+    });
+
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       const active = btn.dataset.lang === lang;
       btn.classList.toggle("active", active);
